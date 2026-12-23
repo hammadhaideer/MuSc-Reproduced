@@ -1,0 +1,7 @@
+data/
+output/
+pretrained_ckpts/
+__pycache__/
+*.pyc
+*.err
+reproduction/results/smoke_*
