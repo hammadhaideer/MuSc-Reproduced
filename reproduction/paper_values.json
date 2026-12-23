@@ -1,0 +1,49 @@
+{
+ "source": "Li et al., MuSc: Zero-Shot Industrial Anomaly Classification and Segmentation with Mutual Scoring of the Unlabeled Images, ICLR 2024, Table 1 (0-shot). All values in %; no std is reported.",
+ "readme_source": "Mean values in the README of the official repository, 'Results of different datasets' (commit b76b93d); they differ slightly from the paper.",
+ "metrics": [
+  "I-AUROC",
+  "I-F1max",
+  "I-AP",
+  "P-AUROC",
+  "P-F1max",
+  "P-AP",
+  "PRO"
+ ],
+ "mvtec": [
+  97.8,
+  97.5,
+  99.1,
+  97.3,
+  62.6,
+  62.7,
+  93.8
+ ],
+ "visa": [
+  92.8,
+  89.5,
+  93.5,
+  98.8,
+  48.8,
+  45.1,
+  92.7
+ ],
+ "mvtec_readme": [
+  97.77,
+  97.37,
+  99.07,
+  97.11,
+  62.16,
+  62.26,
+  93.45
+ ],
+ "visa_readme": [
+  92.57,
+  89.06,
+  93.31,
+  98.71,
+  48.9,
+  45.38,
+  92.43
+ ]
+}
