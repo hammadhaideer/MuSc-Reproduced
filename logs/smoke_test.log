@@ -1,0 +1,12 @@
+wrote 10 scores and maps to <tmp>/o1
+wrote 10 scores and maps to <tmp>/o2
+$ python eval_protocol.py --ref_dir <tmp>/ref --query_dir <tmp>/query --out_dir <tmp>/o1 --category screw --shots 0 --seed 0 --device cuda:3 --img_size 518
+PASS scores.csv has 10 rows (expected 10)
+PASS all scores finite
+PASS one map per query
+PASS map float16 and finite, shape (518, 518)
+PASS run_info.json complete
+PASS mean anomalous score 0.5328 > mean normal score 0.2202
+$ python eval_protocol.py --ref_dir <tmp>/ref --query_dir <tmp>/query --out_dir <tmp>/o2 --category screw --shots 0 --seed 0 --device cuda:3 --img_size 518
+PASS determinism: identical scores for the same seed run twice
+SMOKE TEST PASSED

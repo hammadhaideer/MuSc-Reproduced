@@ -58,7 +58,7 @@ out/
 ├── maps/<stem>.npy float16 anomaly map, 518x518, higher = more anomalous
 └── run_info.json   method, official repo + commit, checkpoint SHA-256, image size, seed, torch/cuda versions, wall-clock time
 ```
-Pixel maps: **yes**. Tests: `python reproduction/tests/smoke_test.py --mvtec <MVTec AD root>` (1 category, 10 queries, finite scores, anomalous > normal on average, same seed twice gives identical scores).
+Pixel maps: **yes**. Tests: `python reproduction/tests/smoke_test.py --mvtec <MVTec AD root>` (1 category, 10 queries, finite scores, anomalous > normal on average, same seed twice gives identical scores), log in [logs/smoke_test.log](logs/smoke_test.log).
 
 ## Citation:
 If you found MuSc useful, please cite the original paper (this repository only reproduces it):
